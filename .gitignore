@@ -1,0 +1,8 @@
+__pycache__/
+data/
+mlruns/
+*.db
+*.joblib
+*.png
+*.log
+*.csv

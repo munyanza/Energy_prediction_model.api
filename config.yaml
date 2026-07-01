@@ -1,0 +1,19 @@
+file_path: "/home/munyanza/Documents/_MODELS_/Energy/data/test_energy_data.csv"
+target: "Energy Consumption"
+
+test_size: 0.2 
+random_state: 42 
+
+columns: 
+  categorical_cols:
+    - Building Type
+    - Day of Week
+    
+  numerical_cols: 
+    - Square Footage
+    - Number of Occupants
+    - Appliances Used
+    - Average Temperature
+
+model_save_path: "model.joblib"
+
